@@ -48,7 +48,7 @@ PS: 图片可能需连接VPN后刷新尝试
 2026
 ---
 
-- Li M, Li L, Zhang Z, et al. A novel method for generating permutation mass functions using permutations to represent class bias[J]. *Expert Systems with Applications*, 2026: 132004.
+- Li M, Li L, Zhang Z, et al. A novel method for generating permutation mass functions using permutations to represent class bias[J]. *Expert Systems with Applications*, 2026: 132004. **(Hot Paper; Highly Cited Paper)**
 - Li M, Zhang Q. Local entropy and nonextensivity of networks ensemble[J]. *Communications in Nonlinear Science and Numerical Simulation*, 2026，152: 109369.
 - Xian Y, Zhang Z, Zhang C, Li M, et al. Evidential reconstruction of network from time series[J]. *Chaos, Solitons & Fractals*, 2026, 211: 118866.
 - Zhang Z, Xian Y, Sun L, Li M, et al. Link prediction of complex networks based on path-penalized collective influence[J]. *Physica A: Statistical Mechanics and its Applications*, 2026: 132003.
