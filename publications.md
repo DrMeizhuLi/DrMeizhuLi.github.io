@@ -42,6 +42,7 @@ PS: 图片可能需连接VPN后刷新尝试
 
 - Li M, Wang L, Huang S, et al. Hyperspectral image classification under label noise via multi-scale dual-view graph and dual-homogeneity[J]. *Pattern Recognition*, 2027, 183: 114848.
 - Li M, Wu N, Zhang Q. Evidence-fused quantification of structural similarity in complex networks[J]. *Neurocomputing*, 2027, 707: 135051.
+- Li M, Yang L, Huang S, et al. GGRD-Net: A geometry-guided residual diffusion network for hyperspectral and LiDAR joint classification[J]. Applied Soft Computing, 2027: 116831.
 
 
 2026
