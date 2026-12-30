@@ -56,7 +56,9 @@ PS: 图片可能需连接VPN后刷新尝试
 - Xian Y, Chen L, Li M\*, et al. Topological complexity quantification in hypergraphs networks via hyperedge-based entropic measures[J]. *Pysics Letters A*, 2026, 569:131233.
 - Zhang Q, Li M. Ensemble equivalence and asymptotic equipartition property in information theory[J]. Physics Letters A, 2026: 132316.
 - Ding K, Li M\*, Zhang Q\*. A location centrality of nodes in complex networks[J]. *International Journal of Modern Physics C*, 2026, 37(08): 2550133.
+- Zhang Z, Wang Y, Wan B, Li M, et al. Identification of the influential nodes in complex networks based on the nonlinear dynamics of solitons[J]. International Journal of Modern Physics C, 2026: 2750194.
 - Zhang C, Xian Y, Yuan X, Li M\*, et al. Restricted Network Reconstruction from Time Series via Dempster–Shafer Evidence Theory[J]. *Entropy*, 2026, 28(2): 148.
+- Xian Y, Zhang Z, Mingyue Xia\*, Li M\*, et al. Belief-entropy-guided selective fusion for evidential network reconstruction from time series[J]. *Entropy*, 2026, 28, 1421.
 
 
 2025
